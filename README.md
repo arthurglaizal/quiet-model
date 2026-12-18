@@ -110,20 +110,6 @@ quiet-model/
 
 Run the checks with `claude plugin validate .` and `claude plugin test .`.
 
-## Quiet mods
-
-<p align="center">
-  <img src="https://github.com/arthurglaizal/quiet-model/releases/download/v2.0.0/quiet-mods.png" alt="Quiet Token Bar and Quiet Model stacked above the Claude Code prompt" width="100%">
-</p>
-
-The Quiet mods share one design: grey by default, color only when something needs you. They stack neatly above the prompt.
-
-| | Mod | Description |
-| :-: | --- | --- |
-| <a href="https://github.com/arthurglaizal/quiet-token-bar"><img src="https://raw.githubusercontent.com/arthurglaizal/quiet-token-bar/main/.claude-plugin/icon.png" alt="" width="40"></a> | [Quiet&nbsp;Token&nbsp;Bar](https://github.com/arthurglaizal/quiet-token-bar) | Your context window in one quiet line: a patterned bar, a compact button and your session and weekly limits, grey until something gets warm. |
-| <a href="https://github.com/arthurglaizal/quiet-cost"><img src="https://raw.githubusercontent.com/arthurglaizal/quiet-cost/main/.claude-plugin/icon.png" alt="" width="40"></a> | [Quiet&nbsp;Cost](https://github.com/arthurglaizal/quiet-cost) | What each reply cost, in one quiet grey line under it: an estimated price, the time and the tokens, and more figures you pick. |
-| <a href="https://github.com/arthurglaizal/quiet-server"><img src="https://raw.githubusercontent.com/arthurglaizal/quiet-server/main/.claude-plugin/icon.png" alt="" width="40"></a> | [Quiet&nbsp;Server](https://github.com/arthurglaizal/quiet-server) | Launch your servers without leaving the conversation and catch the ones still running elsewhere: a count in the status line, the details in a pane. |
-
 ## Support
 
 If you find my work useful, you can [buy me a coffee](https://ko-fi.com/arturo_ux) ☕️
@@ -131,3 +117,12 @@ If you find my work useful, you can [buy me a coffee](https://ko-fi.com/arturo_u
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+<h3 align="center">Liked this one? There's a whole menu.</h3>
+<p align="center">Tiny skills and mods for Claude Code, Codex and any AI chat, by arturo ux.</p>
+
+<a href="https://github.com/arthurglaizal/arturo-ux-ai-skill-mods"><img src="https://raw.githubusercontent.com/arthurglaizal/arturo-ux-ai-skill-mods/main/assets/teaser-mosaic.png" alt="All arturo ux AI skills and mods" width="100%"></a>
+
+<p align="center"><a href="https://github.com/arthurglaizal/arturo-ux-ai-skill-mods"><b>See all the skills and mods →</b></a></p>
